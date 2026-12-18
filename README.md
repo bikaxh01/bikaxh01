@@ -4,8 +4,6 @@
 
 ### Building AI products, full-stack apps, and things that make life a little easier.
 
-🌍 From Earth • 🚀 Always Building
-
 <p>
   <a href="mailto:mishrabikash202@gmail.com">Email</a> •
   <a href="https://www.linkedin.com/in/contact-bikash/">LinkedIn</a> •
@@ -26,93 +24,6 @@ Outside of coding, you'll probably find me learning something new, watching tech
 
 ---
 
-## 🚀 Currently Working On
-
-- 🤖 AI Agents
-- 📄 RAG Applications
-- 🎙️ AI Podcast Generator
-- 🎬 AI Animation Generator
-- ⚡ Full Stack Applications
-- ☁️ Distributed Backend Systems
-
----
-
-## 🧰 Tech I Use
-
-```txt
-Frontend
-├── Next.js
-├── React
-├── TypeScript
-└── Tailwind CSS
-
-Backend
-├── Node.js
-├── Express
-├── FastAPI
-└── Prisma
-
-AI
-├── LangChain
-├── LangGraph
-├── OpenAI
-├── Gemini
-└── Pinecone
-
-Database
-├── PostgreSQL
-├── MongoDB
-└── Redis
-
-DevOps
-├── Docker
-├── Kubernetes
-├── AWS
-└── GitHub Actions
-```
-
----
-
-## 🌟 Favorite Projects
-
-### 🎬 AnimAI
-
-Generate educational animations from simple text prompts using AI.
-
-### 🎙️ EchoMind
-
-Turn documents into natural-sounding podcasts with AI.
-
-### 📄 ChatPDF
-
-Upload a PDF and chat with it using RAG and vector search.
-
-
-
-## ☕ Current Status
-
-```bash
-> whoami
-
-Bikash
-
-Full Stack Developer
-AI Explorer
-Professional Googler
-Learning something new every day
-```
-
----
-
-## 🎯 2026 Goals
-
-- Build more AI products
-- Contribute to Open Source
-- Learn deeper backend architecture
-- Share what I learn
-- Keep shipping cool stuff
-
----
 
 <div align="center">
 
