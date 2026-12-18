@@ -23,12 +23,3 @@ Lately, I've been spending most of my time exploring AI agents, RAG, LangGraph, 
 Outside of coding, you'll probably find me learning something new, watching tech talks, or wondering why the code I wrote yesterday suddenly stopped working today.
 
 ---
-
-
-<div align="center">
-
-### Thanks for stopping by! ⭐
-
-*"The best way to learn is to build."*
-
-</div>
